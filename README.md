@@ -1,5 +1,7 @@
 # Pairwise
 
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-realtime-6366F1) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Drizzle-316192?logo=postgresql&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 A real-time collaborative code review and pair programming platform. Pairwise delivers a VS Code-like editing experience with session snapshots, inline comments, diff viewing, and session replay — all synchronized in real time via WebSockets.
 
 ## Features
@@ -39,7 +41,7 @@ A real-time collaborative code review and pair programming platform. Pairwise de
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/SalimTag/PairwiseRepl.git
+git clone https://github.com/salimtagemouati/PairwiseRepl.git
 cd PairwiseRepl
 ```
 
@@ -179,4 +181,8 @@ Please ensure your code passes type checking (`npm run check`) before submitting
 
 ## License
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+This project is licensed under the [MIT License](LICENSE).
+
+## Author
+
+Built by [Salim Tagemouati](https://salimtagemouati.dev) · [LinkedIn](https://www.linkedin.com/in/salim-tagemouati/) · [GitHub](https://github.com/salimtagemouati)
