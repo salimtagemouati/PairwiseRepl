@@ -306,7 +306,6 @@ export async function registerRoutes(app: Express): Promise<Server> {
           author: {
             id: users.id,
             username: users.username,
-            email: users.email,
             avatarUrl: users.avatarUrl,
           },
         })
@@ -374,7 +373,6 @@ export async function registerRoutes(app: Express): Promise<Server> {
             id: users.id,
             username: users.username,
             displayName: users.displayName,
-            email: users.email,
             avatarUrl: users.avatarUrl,
             bio: users.bio,
             createdAt: users.createdAt,

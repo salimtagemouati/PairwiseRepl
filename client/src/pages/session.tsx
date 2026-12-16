@@ -44,7 +44,7 @@ export default function SessionPage() {
     queryKey: ["/api/sessions", sessionId, "snapshots"],
   });
 
-  const { data: comments } = useQuery<(InlineComment & { author: { username: string; email: string | null; avatarUrl: string | null } })[]>({
+  const { data: comments } = useQuery<(InlineComment & { author: { username: string; avatarUrl: string | null } })[]>({
     queryKey: ["/api/sessions", sessionId, "comments"],
   });
 

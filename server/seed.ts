@@ -1,5 +1,12 @@
+import { randomBytes, scryptSync } from "node:crypto";
 import { db } from "./db";
 import { users, sessions, sessionParticipants } from "@shared/schema";
+
+// The app does not log in with passwords yet, but never store one in plain text.
+function hashPassword(password: string): string {
+  const salt = randomBytes(16).toString("hex");
+  return `scrypt:${salt}:${scryptSync(password, salt, 64).toString("hex")}`;
+}
 
 async function seed() {
   console.log("Seeding database...");
@@ -8,7 +15,7 @@ async function seed() {
     .insert(users)
     .values({
       username: "demo_user",
-      password: "password123",
+      password: hashPassword(process.env.SEED_DEMO_PASSWORD ?? randomBytes(12).toString("base64url")),
       displayName: "Demo User",
       email: "demo@pairwise.dev",
       avatarUrl: null,
