@@ -24,7 +24,7 @@ async function seed() {
     .onConflictDoNothing()
     .returning();
 
-  console.log("Created test user:", testUser);
+  console.log("Created user ID:", testUser.id);
 
   const [session1] = await db
     .insert(sessions)
@@ -48,7 +48,6 @@ async function seed() {
     .onConflictDoNothing()
     .returning();
 
-  console.log("Created sessions:", [session1, session2]);
 
   if (session1) {
     await db.insert(sessionParticipants).values({
